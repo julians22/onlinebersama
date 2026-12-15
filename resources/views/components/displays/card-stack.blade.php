@@ -13,6 +13,11 @@
     </div>
     {{-- Image --}}
     <div class="shrink-0 rounded-[10px] overflow-hidden">
-        <img class="w-full aspect-square md:size-75" src="{{ asset($image) }}" alt="{{ $alt }}">
+        {{-- If our env is production, use assetAwsUrl --}}
+        @env('production')
+            <img class="w-full aspect-square md:size-75" src="{{ assetAwsUrl('onlinebersama/' . $image) }}" alt="{{ $alt }}">
+        @else
+            <img class="w-full aspect-square md:size-75" src="{{ asset($image) }}" alt="{{ $alt }}">
+        @endenv
     </div>
 </div>
