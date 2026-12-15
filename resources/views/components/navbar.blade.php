@@ -18,7 +18,7 @@
                 <a
                     data-analytics-name="logo | .com"
                     href="{{ route('index') }}">
-                    <img class="w-20 lg:w-31.5" src="{{ asset('images/logo-com-white.svg') }}" alt="OnlineBersama">
+                    <img class="w-20 lg:w-31.5" src="{{ assetAwsUrl('onlinebersama/images/logo-com-white.svg') }}" alt="OnlineBersama">
                 </a>
             </div>
             <div class="flex items-center gap-x-7.5">
@@ -102,7 +102,7 @@
                     </div>
                     <div class="flex-1 flex flex-col gap-4 bg-light-gray-100 p-3 w-full 2xl:p-5">
                         <div class="group relative rounded-2xl w-full aspect-video overflow-hidden cursor-pointer lg:max-w-117.5 xl:max-w-full 2xl:h-54.25" @click="$store.videoModal.openModal('{{ config('onlinebersama.video_id.ikat_indonesia') }}')">
-                            <img data-analytics-name="video image | IKAT Indonesia" class="size-full object-cover object-top" src="{{ asset('images/placeholder-video-why-com.webp') }}"  alt="">
+                            <img data-analytics-name="video image | IKAT Indonesia" class="size-full object-cover object-top" src="{{ assetAwsUrl('onlinebersama/images/placeholder-video-why-com.webp') }}"  alt="">
                             <button type="button" data-analytics-name="play button | IKAT Indonesia" class="transition-all duration-300 ease-in-out cursor-pointer top-1/2 left-1/2 absolute size-14 -translate-x-1/2 -translate-y-1/2 group-hover:scale-110">
                                 <x-icons.play width="56" height="56" fill="#fff" />
                             </button>
@@ -130,7 +130,7 @@
                     data-analytics-name="text | .com"
                     href="{{ route('index') }}"
                     class="flex justify-center items-center">
-                    <img class="w-20" src="{{ asset('images/logo-com-blue.svg') }}" alt="">
+                    <img class="w-20" src="{{ assetAwsUrl('onlinebersama/images/logo-com-blue.svg') }}" alt="">
                 </a>
                 <button type="button" @click="sidebar = false" class="cursor-pointer">
                     <x-icons.close width="24" height="24" fill="#A7127E" />
@@ -189,7 +189,7 @@
                 </div>
                 <div class="border-t-2 border-light-gray-300 flex flex-col gap-4 w-full px-3 py-3 sm:px-6">
                     <div class="group relative rounded-2xl w-full aspect-video overflow-hidden cursor-pointer min-[500px]:max-w-97.5 min-[500px]:h-54.25" @click="$store.videoModal.openModal('{{ config('onlinebersama.video_id.ikat_indonesia') }}')">
-                        <img data-analytics-name="video image | IKAT Indonesia" class="size-full object-cover object-top" src="{{ asset('images/placeholder-video-why-com.webp') }}" alt="">
+                        <img data-analytics-name="video image | IKAT Indonesia" class="size-full object-cover object-top" src="{{ assetAwsUrl('onlinebersama/images/placeholder-video-why-com.webp') }}" alt="">
                         <button
                             type="button"
                             data-analytics-name="play button | IKAT Indonesia"
