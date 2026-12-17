@@ -31,7 +31,7 @@
         <div class="absolute inset-0 bg-gradient-hero size-full"></div>
         <video
             x-ref="heroVideo"
-            class="w-full h-100 object-cover aspect-48/17 md:h-145"
+            class="w-full h-100 object-cover aspect-48/17 md:h-145 motion-reduce:transform-none"
             poster="{{ assetAwsUrl('onlinebersama/images/hero-homepage.webp') }}"
             preload="none"
             autoplay="true"
@@ -126,8 +126,8 @@
             </div>
         </div>
         <div x-data data-analytics-level2="Not Just a Domain. A Declaration." class="group relative cursor-pointer" @click="$store.videoModal.openModal('{{ config('onlinebersama.video_id.bukan_sekadar_domain') }}')">
-            <img class="mx-auto hidden lg:block" src="{{ assetAwsUrl('onlinebersama/images/placeholder-video-how.webp') }}" alt="">
-            <img class="w-full mx-auto block object-cover sm:h-200 sm:object-bottom md:h-210 min-[900px]:h-230! lg:hidden" src="{{ assetAwsUrl('onlinebersama/images/placeholder-video-how-mobile.webp') }}" alt="">
+            <img class="mx-auto hidden lg:block" loading="lazy" src="{{ assetAwsUrl('onlinebersama/images/placeholder-video-how.webp') }}" alt="">
+            <img class="w-full mx-auto block object-cover sm:h-200 sm:object-bottom md:h-210 min-[900px]:h-230! lg:hidden" loading="lazy" src="{{ assetAwsUrl('onlinebersama/images/placeholder-video-how-mobile.webp') }}" alt="">
             <button type="button" data-analytics-name="play button | Not Just a Domain. A Declaration." class="absolute top-2/3 left-1/2 z-10 -translate-x-1/2 -translate-y-1/2 transition-all duration-300 ease-in-out cursor-pointer hover:scale-110 min-[900px]:top-[60%] lg:top-[55%] group-hover:scale-110">
                 <x-icons.large-play-rounded width="130" height="130" fill="#304D6D" stroke="#304D6D" strokeWidth="4" class="size-10 min-[400px]:size-16 lg:size-20 2xl:size-32.5" />
             </button>
@@ -190,7 +190,7 @@
                     </div>
                     <div x-data class="group relative rounded-[10px] overflow-hidden" @click="$store.videoModal.openModal('{{ config('onlinebersama.video_id.ikat_indonesia') }}')">
                         <div data-analytics-name="video image | IKAT Indonesia" class="cursor-pointer">
-                            <img class="w-full cursor-pointer rounded-[10px]" src="{{ assetAwsUrl('onlinebersama/images/placeholder-video-why-com.webp') }}" alt="">
+                            <img class="w-full cursor-pointer rounded-[10px]" loading="lazy" src="{{ assetAwsUrl('onlinebersama/images/placeholder-video-why-com.webp') }}" alt="">
                             <div class="top-0 left-0 absolute bg-gradient-video size-full"></div>
                             <div class="bottom-0 left-0 p-8 absolute hidden sm:block">
                                 <div class="max-w-3xl space-y-2 text-white">

@@ -9,7 +9,7 @@
         'object-right' => $position === 'right',
         'object-center' => $position === 'center',
         'aspect-208/223 object-cover w-full h-71.25 md:h-111.5'
-    ]) src="{{ $image }}" alt="{{ $alt }}">
+    ]) src="{{ $image }}" alt="{{ $alt }}" loading="lazy">
     <div class="absolute top-0 left-0 flex flex-col justify-between size-full py-2.5 px-3 sm:p-4 md:p-6">
         <div class="text-white">
             <p class="paragraph-md leading-5! text-[16px]! md:leading-7! md:text-[18px]!">.com untuk</p>

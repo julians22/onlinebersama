@@ -8,7 +8,7 @@ RUN npm run build
 
 # STAGE 2: PHP-FPM
 # FROM php:8.3-fpm-alpine
-FROM php:8.3.37-fpm-alpine
+FROM php:8.3.38-fpm-alpine
 # atau jika menggunakan base Ubuntu/Debian:
 # FROM php:8.3.37-fpm
 RUN apk add --no-cache icu-dev libpng-dev libzip-dev zlib-dev git unzip curl

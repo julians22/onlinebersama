@@ -7,7 +7,7 @@
                 class="w-25 lg:w-31.5"
                 data-analytics-name="logo | .com"
                 href="{{ route('index') }}">
-                <img class="w-full" src="{{ asset('images/logo-com-white.svg') }}" alt="OnlineBersama">
+                <img class="w-full" src="{{ assetAwsUrl('onlinebersama/images/logo-com-white.svg') }}" alt="OnlineBersama">
             </a>
             <div class="flex flex-col md:gap-8 md:flex-row lg:justify-between lg:w-132.5">
                 <div class="flex flex-col lg:w-full lg:max-w-75.5">
