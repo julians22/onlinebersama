@@ -10,8 +10,8 @@ RUN npm run build
 FROM alpine:3.20
 
 # Buat user/group www-data (UID/GID 82 standar Alpine PHP)
-RUN addgroup -g 82 -S www-data \
-    && adduser -u 82 -D -S -G www-data www-data
+RUN addgroup -g 82 -S www-data 2>/dev/null || true \
+    && adduser -u 82 -D -S -G www-data www-data 2>/dev/null || true
 
 # 1. Install build dependencies sementara
 RUN apk add --no-cache --virtual .build-deps \
