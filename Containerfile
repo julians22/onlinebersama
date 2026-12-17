@@ -16,6 +16,7 @@ RUN addgroup -g 82 -S www-data 2>/dev/null || true \
 # 1. Install build dependencies sementara
 RUN apk add --no-cache --virtual .build-deps \
     autoconf dpkg-dev dpkg file g++ gcc libc-dev make pkgconf re2c \
+    curl xz tar \
     curl-dev openssl-dev libxml2-dev sqlite-dev oniguruma-dev \
     icu-dev libpng-dev libzip-dev zlib-dev
 
