@@ -52,6 +52,11 @@ if (!function_exists('assetAwsUrl')) {
     function assetAwsUrl(string $key){
         $base_url = config('onlinebersama.s3_asset_url');
 
+        if (empty($base_url)) {
+            $key = str_replace('onlinebersama/', '', $key);
+            return asset($key);
+        }
+
         // remove "/" from the start of the key
         $key = ltrim($key, '/');
         return $base_url . '/' . $key;

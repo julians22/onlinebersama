@@ -56,7 +56,7 @@ return [
     |
     */
     'brightcove_account_id' => '6056665203001',
-    'brightcove_player_id' => 'vJVBLg3XR',
+    'brightcove_player_id' => '5fmc298uGk',
 
     /*
     |--------------------------------------------------------------------------
