@@ -39,6 +39,11 @@ document.addEventListener('alpine:init', () => {
 
             let videoRender = document.getElementById('vjs-video-render');
             videoRender.innerHTML = '';
+
+            let videoScript = document.querySelector('script[src^="https://players.brightcove.net/"]');
+            if (videoScript) {
+                videoScript.remove();
+            }
         },
         loadVideo() {
             let videoRender = document.getElementById('vjs-video-render');
